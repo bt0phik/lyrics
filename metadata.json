@@ -1,0 +1,6 @@
+{
+  "name": "LyricPulse",
+  "description": "Real-time synced music lyrics player and animated word-highlighting home screen widget powered by music service APIs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

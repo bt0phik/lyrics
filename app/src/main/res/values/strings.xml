@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">LyricPulse</string>
+    <string name="widget_name">Живой текст песни</string>
+    <string name="widget_description">Синхронизированный текст играющей музыки с подсветкой слов и плавным движением строк</string>
+    <string name="nav_player">Плеер</string>
+    <string name="nav_search">Поиск API</string>
+    <string name="nav_widget">Виджет</string>
+    <string name="notification_channel_name">Воспроизведение и синхронизация текста</string>
+    <string name="notification_channel_desc">Управление музыкой и обновление виджета текста в реальном времени</string>
+    <string name="cd_album_art">Обложка трека</string>
+    <string name="cd_play_pause">Воспроизвести или поставить на паузу</string>
+    <string name="cd_prev_line">Предыдущая строка</string>
+    <string name="cd_next_line">Следующая строка</string>
+    <string name="cd_open_app">Открыть приложение</string>
+    <string name="cd_search_icon">Поиск музыки и текстов</string>
+    <string name="cd_local_audio">Выбрать аудиофайл с устройства</string>
+</resources>

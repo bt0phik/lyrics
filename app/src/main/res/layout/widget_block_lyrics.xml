@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_lyrics_stage"
+    android:layout_width="match_parent"
+    android:layout_height="0dp"
+    android:layout_marginTop="2dp"
+    android:layout_marginBottom="4dp"
+    android:layout_weight="1"
+    android:gravity="center_vertical"
+    android:orientation="vertical">
+
+    <ViewFlipper
+        android:id="@+id/prev_line_flipper"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inAnimation="@anim/lyric_slide_in"
+        android:outAnimation="@anim/lyric_slide_out">
+
+        <TextView
+            android:id="@+id/prev_slot_0"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text=""
+            android:textColor="#59FFFFFF"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/prev_slot_1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text=""
+            android:textColor="#59FFFFFF"
+            android:textSize="12sp" />
+    </ViewFlipper>
+
+    <ViewFlipper
+        android:id="@+id/active_line_flipper"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="3dp"
+        android:layout_marginBottom="3dp"
+        android:inAnimation="@anim/lyric_slide_in"
+        android:outAnimation="@anim/lyric_slide_out">
+
+        <TextView
+            android:id="@+id/active_slot_0"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:lineSpacingMultiplier="1.1"
+            android:maxLines="2"
+            android:text="Живой текст песни появится здесь"
+            android:textColor="#FFFFFFFF"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/active_slot_1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:lineSpacingMultiplier="1.1"
+            android:maxLines="2"
+            android:text="Живой текст песни появится здесь"
+            android:textColor="#FFFFFFFF"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+    </ViewFlipper>
+
+    <ViewFlipper
+        android:id="@+id/next_line_flipper"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inAnimation="@anim/lyric_slide_in"
+        android:outAnimation="@anim/lyric_slide_out">
+
+        <TextView
+            android:id="@+id/next_slot_0"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="Нажмите для поиска музыки"
+            android:textColor="#73FFFFFF"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/next_slot_1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="Нажмите для поиска музыки"
+            android:textColor="#73FFFFFF"
+            android:textSize="12sp" />
+    </ViewFlipper>
+
+</LinearLayout>
